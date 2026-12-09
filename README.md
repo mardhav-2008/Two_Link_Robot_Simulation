@@ -248,7 +248,6 @@ uv run pytest
 
 - Mardhav Rayapati
 - Jinadev RP
-- Hari Ramachandran
 - Pradeep S
 
 ## License
